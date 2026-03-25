@@ -1,0 +1,54 @@
+2026-02-07 17:29:14,137 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-07 17:29:14,137 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 扫地机器人在我所在的气温下如何保养
+2026-02-07 17:29:18,060 - agent - INFO - middleware.py:21 - [tool monitor]执行工具:get_user_location
+2026-02-07 17:29:18,060 - agent - INFO - middleware.py:22 - [tool monitor]传入参数:{}
+2026-02-07 17:29:18,061 - agent - INFO - middleware.py:26 - [tool monitor]工具get_user_location调用成功
+2026-02-07 17:29:18,061 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-07 17:29:18,066 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 合肥
+2026-02-07 17:29:21,968 - agent - INFO - middleware.py:21 - [tool monitor]执行工具:get_weather
+2026-02-07 17:29:21,968 - agent - INFO - middleware.py:22 - [tool monitor]传入参数:{'city': '合肥'}
+2026-02-07 17:29:21,969 - agent - INFO - middleware.py:26 - [tool monitor]工具get_weather调用成功
+2026-02-07 17:29:21,970 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息。
+2026-02-07 17:29:21,970 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 合肥天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时内降雨概率极低
+2026-02-07 17:29:30,425 - agent - INFO - middleware.py:21 - [tool monitor]执行工具:rag_summarize
+2026-02-07 17:29:30,425 - agent - INFO - middleware.py:22 - [tool monitor]传入参数:{'query': '扫地机器人在不同温度和湿度环境下的保养方法'}
+2026-02-07 17:29:35,693 - agent - INFO - middleware.py:26 - [tool monitor]工具rag_summarize调用成功
+2026-02-07 17:29:35,694 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息。
+2026-02-07 17:29:35,694 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 暂无相关参考资料，无法提供基于资料的总结。
+2026-02-07 17:42:41,047 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-07 17:42:41,047 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 给我生成我的使用报告
+2026-02-07 17:42:44,235 - agent - INFO - middleware.py:21 - [tool monitor]执行工具:get_user_id
+2026-02-07 17:42:44,235 - agent - INFO - middleware.py:22 - [tool monitor]传入参数:{}
+2026-02-07 17:42:44,236 - agent - INFO - middleware.py:26 - [tool monitor]工具get_user_id调用成功
+2026-02-07 17:42:44,236 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-07 17:42:44,236 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 1004
+2026-02-07 17:42:47,261 - agent - INFO - middleware.py:21 - [tool monitor]执行工具:get_current_month
+2026-02-07 17:42:47,261 - agent - INFO - middleware.py:22 - [tool monitor]传入参数:{}
+2026-02-07 17:42:47,262 - agent - INFO - middleware.py:26 - [tool monitor]工具get_current_month调用成功
+2026-02-07 17:42:47,262 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有5条消息。
+2026-02-07 17:42:47,262 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 2025-12
+2026-02-07 17:42:49,931 - agent - INFO - middleware.py:21 - [tool monitor]执行工具:fill_context_for_report
+2026-02-07 17:42:49,931 - agent - INFO - middleware.py:22 - [tool monitor]传入参数:{}
+2026-02-07 17:42:49,933 - agent - INFO - middleware.py:26 - [tool monitor]工具fill_context_for_report调用成功
+2026-02-07 17:42:49,933 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有7条消息。
+2026-02-07 17:42:49,933 - agent - DEBUG - middleware.py:45 - [log_before_model]list | fill_context_for_report已调用
+2026-02-07 17:42:52,709 - agent - INFO - middleware.py:21 - [tool monitor]执行工具:fetch_external_data
+2026-02-07 17:42:52,709 - agent - INFO - middleware.py:22 - [tool monitor]传入参数:{'user_id': '1004', 'month': '2025-12'}
+2026-02-07 17:42:52,716 - agent - INFO - middleware.py:26 - [tool monitor]工具fetch_external_data调用成功
+2026-02-07 17:42:52,717 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有9条消息。
+2026-02-07 17:42:52,717 - agent - DEBUG - middleware.py:45 - [log_before_model]list | {"特征": "85㎡ | 2猫 | 混合地面", "效率": "猫砂泼洒处理:5次/月\\n自动回充成功率:95%", "耗材": "主刷寿命:剩余40天\\n滤网寿命:剩余45天", "对比": "清洁效率优于同类养宠家庭35%"}
+2026-02-07 17:42:55,474 - agent - INFO - middleware.py:21 - [tool monitor]执行工具:rag_summarize
+2026-02-07 17:42:55,474 - agent - INFO - middleware.py:22 - [tool monitor]传入参数:{'query': '养猫家庭扫地机器人维护保养建议'}
+2026-02-07 17:42:57,831 - agent - INFO - middleware.py:26 - [tool monitor]工具rag_summarize调用成功
+2026-02-07 17:42:57,832 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有11条消息。
+2026-02-07 17:42:57,832 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 暂无相关参考资料，无法提供基于资料的总结。
+2026-02-07 17:43:00,986 - agent - INFO - middleware.py:21 - [tool monitor]执行工具:rag_summarize
+2026-02-07 17:43:00,987 - agent - INFO - middleware.py:22 - [tool monitor]传入参数:{'query': '扫地机器人主刷和滤网更换周期及维护方法'}
+2026-02-07 17:43:03,850 - agent - INFO - middleware.py:26 - [tool monitor]工具rag_summarize调用成功
+2026-02-07 17:43:03,851 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有13条消息。
+2026-02-07 17:43:03,851 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 暂无相关参考资料，无法提供扫地机器人主刷和滤网更换周期及维护方法的准确信息。
+2026-02-07 17:43:06,598 - agent - INFO - middleware.py:21 - [tool monitor]执行工具:rag_summarize
+2026-02-07 17:43:06,598 - agent - INFO - middleware.py:22 - [tool monitor]传入参数:{'query': '扫地机器人处理猫砂和宠物毛发的最佳实践'}
+2026-02-07 17:43:08,944 - agent - INFO - middleware.py:26 - [tool monitor]工具rag_summarize调用成功
+2026-02-07 17:43:08,944 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有15条消息。
+2026-02-07 17:43:08,944 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 暂无相关参考资料，无法提供基于资料的总结。

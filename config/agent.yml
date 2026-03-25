@@ -1,0 +1,4 @@
+external_data_path: data/external/records.csv
+gaodekey: 3b3d0c1672b7545f28697873192e2f75
+gaode_base_url: https://restapi.amap.com
+gaode_timeout: 5

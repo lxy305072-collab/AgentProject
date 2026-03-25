@@ -1,0 +1,9 @@
+2026-03-04 17:51:46,218 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-04 17:51:46,219 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 你好
+2026-03-04 17:52:12,447 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-04 17:52:12,448 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 河南今天天气如何
+2026-03-04 17:52:19,768 - agent - INFO - middleware.py:21 - [tool monitor]执行工具:get_weather
+2026-03-04 17:52:19,769 - agent - INFO - middleware.py:22 - [tool monitor]传入参数:{'city': '河南'}
+2026-03-04 17:52:19,770 - agent - INFO - middleware.py:26 - [tool monitor]工具get_weather调用成功
+2026-03-04 17:52:20,303 - agent - INFO - middleware.py:43 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-04 17:52:20,303 - agent - DEBUG - middleware.py:45 - [log_before_model]list | 河南天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时内降雨概率极低
